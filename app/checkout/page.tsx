@@ -1,7 +1,7 @@
 'use client';
 
 /**
- * /checkout, the 2-Day 'Sleep Like You're 2 Again' Workshop.
+ * /checkout, the 2-Day 'Sleep Like You're 5 Again' Workshop.
  *
  * Built to the same pattern as the ankita-postpartum checkout, which is the
  * house standard for challenge funnels: header with a way back, a centred
@@ -301,8 +301,8 @@ export default function CheckoutPage() {
            third-party surface and a plain raster is the safe format there. */
         image: `${window.location.origin}${asset('/brand/start-right-square.jpg')}`,
         description: priced.type === 'workshop'
-          ? "2-Day Sleep Like You're 2 Again Workshop"
-          : "2-Day Sleep Like You're 2 Again Workshop + add-ons",
+          ? "2-Day Sleep Like You're 5 Again Workshop"
+          : "2-Day Sleep Like You're 5 Again Workshop + add-ons",
         prefill: {
           name: `${f.firstName.trim()} ${f.lastName.trim()}`.trim(),
           email: f.email.trim(),

@@ -1,4 +1,4 @@
-# Sunaina · 2-Day 'Sleep Like You're 2 Again' Workshop
+# Sunaina · 2-Day 'Sleep Like You're 5 Again' Workshop
 
 > Extraction of `Sunaina Project File.md`, the client's current copy source for
 > the funnel. The price is NOT typed anywhere in the build: wherever this file
@@ -7,7 +7,7 @@
 
 ## Hero
 
-2-Day "Sleep Like You're 2 Again" Workshop
+2-Day "Sleep Like You're 5 Again" Workshop
 
 What If Sleeping Peacefully Could Feel Natural Again?
 

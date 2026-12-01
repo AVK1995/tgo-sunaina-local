@@ -25,7 +25,7 @@ import {
 const VALUE = PRICE_RUPEES;
 const ITEM: Ga4Item = {
   item_id: 'sunaina-sleep-workshop-2day',
-  item_name: '2-Day Sleep Like You Are 2 Again Workshop',
+  item_name: '2-Day Sleep Like You Are 5 Again Workshop',
   price: VALUE,
   quantity: 1,
 };

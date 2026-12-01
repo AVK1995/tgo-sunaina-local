@@ -36,7 +36,7 @@ export const CALL_PRICE_RUPEES = addOnPrice(process.env.NEXT_PUBLIC_CALL_PRICE_R
 /** "₹1,500", the one rupee format used everywhere. */
 export const rupees = (n: number) => `₹${n.toLocaleString('en-IN')}`;
 
-export const WORKSHOP_NAME = '2-Day ‘Sleep Like You’re 2 Again’ Workshop';
+export const WORKSHOP_NAME = '2-Day ‘Sleep Like You’re 5 Again’ Workshop';
 
 /**
  * THE schedule. Two comma-separated lists, matched in order, so the first date

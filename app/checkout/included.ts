@@ -5,7 +5,7 @@
  */
 import { PRICE } from '../_landing/offer';
 
-export const LEAD_ITEM = '2-Day Live ‘Sleep Like You’re 2 Again’ Workshop';
+export const LEAD_ITEM = '2-Day Live ‘Sleep Like You’re 5 Again’ Workshop';
 
 /** The two optional add-ons offered on the checkout, and their order-summary
  *  names. Prices come from offer.ts, never from here. */

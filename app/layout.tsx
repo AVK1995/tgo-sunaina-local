@@ -51,7 +51,7 @@ const inter = Inter({
   display: 'swap',
 });
 
-const TITLE = "2-Day 'Sleep Like You're 2 Again' Workshop | S.T.A.R.T. Right";
+const TITLE = "2-Day 'Sleep Like You're 5 Again' Workshop | S.T.A.R.T. Right";
 
 const DESCRIPTION = `Learn how to fall asleep faster, sleep deeper and wake up feeling refreshed every morning, with Sunaina Setia. A live online workshop in Hindi and English on ${WORKSHOP_DATES}, for ${PRICE}.`;
 
